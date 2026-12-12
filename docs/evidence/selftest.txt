@@ -1,0 +1,25 @@
+[ok] 房主清单 2 个文件
+[modsync] 共享已开启，端口 6918，配对码 123456
+[ok] 客机读到清单 2 个文件
+[ok] 清单能往返编码
+[ok] a.jar 判定一致
+[ok] b.jar 判定缺少
+[ok] c.jar 判定多余
+[ok] 没有误判替换
+[ok] 大小写路径不同也能定位本机旧文件
+[ok] 对方标为客户端专属的文件不下发
+[ok] 本机标为客户端专属的文件不会被移出
+[ok] 下载内容一致
+[ok] 下载 SHA-256 一致
+[modsync] 共享已停止
+[ok] 待应用队列 2 项
+[ok] 应用器类已抽到 config 下
+[ok] 应用器在游戏退出前不提前动手
+[ok] 应用器按时退出
+[ok] b.jar 已进入 mods
+[ok] c.jar 已移出 mods
+[ok] c.jar 在禁用目录
+[ok] pending 已清空
+[ok] 结果文件已写
+[PASS] 21 项检查全部通过
+[证据目录] C:\Users\1\AppData\Local\Temp\modsync-selftest-8257579785439666031
