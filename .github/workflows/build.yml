@@ -2,7 +2,6 @@ name: build
 
 on:
   push:
-    branches: [main]
     tags: ['v*']
   workflow_dispatch:
 
@@ -32,12 +31,11 @@ jobs:
           name: modsync-jar
           path: build/libs/*.jar
 
-      - name: Publish release (main)
-        if: github.ref == 'refs/heads/main'
+      - name: Publish release (tag)
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: modsync 1.0.0
+          name: modsync ${{ github.ref_name }}
           body: |
             Minecraft 1.20.1 + Forge 47.4.3 联机模组同步。
 
@@ -45,10 +43,4 @@ jobs:
             房主开共享给地址和配对码，客机检查差异后一键对齐，退出游戏自动替换，再启动进房。
 
             详见 README。
-          files: build/libs/*.jar
-
-      - name: Publish release (tag)
-        if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
-        with:
           files: build/libs/*.jar

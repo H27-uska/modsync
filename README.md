@@ -10,6 +10,15 @@
 > 适用版本：Minecraft **1.20.1** + Forge **47.4.3**（`loaderVersion [47,)`）。
 > 客户端 mod（`clientSideOnly=true`），房主和客机都需要安装。
 
+## 下载
+
+不用自己编译，直接下 Release 里的 jar：
+
+- **https://github.com/H27-uska/modsync/releases/latest** → `modsync-1.0.0.jar`
+- Release 由 GitHub Actions 从当前源码编译，产物 SHA-256：`BE237A33...AA77D`（完整值见 Release 页面）
+
+> 本地手工构建的 jar 和 CI 构建的 jar 字节可能略有不同（javac 版本差异），但自测结果一致（21/21）。
+
 ## 功能
 
 | 功能 | 说明 |
@@ -80,9 +89,10 @@ docs/                    使用说明、验收记录、自测输出
 
 ## 验收状态
 
-- 构建：`BUILD SUCCESSFUL`
+- 构建：`BUILD SUCCESSFUL`（本地 Gradle 8.1.1 + JDK 17）
 - 自测：21/21 通过，退出码 0
 - 已安装到作者的 1.20.1 实例
+- GitHub Actions：`build` 成功，自动发布 Release v1.0.0（`modsync-1.0.0.jar`，63953 字节）
 - **未验证**：真实客户端内点击面板、真实双人联机进服
 
 详见 `docs/验收记录.md`。
